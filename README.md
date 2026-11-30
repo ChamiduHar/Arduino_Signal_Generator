@@ -1,5 +1,8 @@
 # Harshana Robo Labs - Arduino Signal Generator
 
+
+![signal Generator](signalgen (1))
+
 A low-cost audio-range **function / signal generator** built with an Arduino Uno/Nano, a 0.96" OLED and a few push buttons. It was designed for testing amplifier ICs (LM386, TDA2030, etc.) and audio circuits, with no special DDS chip required: the waveform is produced by a software DDS (phase accumulator + lookup table) that drives an 8-bit PWM output, which is smoothed by an RC low-pass filter.
 
 ## Features
